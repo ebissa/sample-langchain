@@ -12,13 +12,13 @@ load_dotenv()
 
 model = init_chat_model("gemini-2.5-flash", model_provider="google_genai")
 
-model.invoke(
-    [
-        HumanMessage(content="Hi! I'm Bob"),
-        AIMessage(content="Hello Bob! How can I assist you today?"),
-        HumanMessage(content="What's my name?"),
-    ]
-)
+# model.invoke(
+#     [
+#         HumanMessage(content="Hi! I'm Bob"),
+#         AIMessage(content="Hello Bob! How can I assist you today?"),
+#         HumanMessage(content="What's my name?"),
+#     ]
+# )
 
 # Define a new graph
 workflow = StateGraph(state_schema=MessageState)
